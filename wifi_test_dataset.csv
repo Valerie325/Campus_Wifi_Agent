@@ -1,0 +1,6 @@
+case_id,scenario,wifi_connected,login_failed,multiple_reports,wifi_visible
+1,No observations,,,,
+2,One failed login,True,True,False,True
+3,Failed login and multiple reports,True,True,True,True
+4,Successful login,True,False,False,True
+5,Wi-Fi network not visible,False,,False,False

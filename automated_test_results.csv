@@ -1,0 +1,11 @@
+Test,Expected Result,Actual Result,Status
+Unknown login does not trigger R1,False,False,PASS
+Forward chaining derives escalation,True,True,PASS
+One failed login probability,0.4857,0.4857,PASS
+Two observations probability,0.8151,0.8151,PASS
+Unknown observations retain prior,0.1,0.1,PASS
+Successful login lowers probability,0.0182,0.0182,PASS
+Low probability recommends monitoring,MONITOR,MONITOR,PASS
+High probability recommends escalation,ESCALATE TO IT FOR REVIEW,ESCALATE TO IT FOR REVIEW,PASS
+Invisible Wi-Fi triggers coverage check,True,True,PASS
+Invalid probability is rejected,True,True,PASS

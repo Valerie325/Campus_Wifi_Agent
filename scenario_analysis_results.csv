@@ -1,0 +1,6 @@
+Scenario,Outage Probability (%),Monitor Loss,Escalation Loss,Recommendation,Rule Escalation
+No observations,10.0,0.8,1.8,MONITOR,No
+One failed login,25.0,2.0,1.5,ESCALATE TO IT FOR REVIEW,No
+Failed login and many reports,81.51,6.5205,0.3699,ESCALATE TO IT FOR REVIEW,Yes
+Successful login,0.65,0.0519,1.987,MONITOR,No
+Wi-Fi network not visible,3.77,0.3019,1.9245,MONITOR,No
